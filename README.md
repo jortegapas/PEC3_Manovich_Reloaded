@@ -1,6 +1,11 @@
 # PEC3_Manovich_Reloaded
 PEC 3 - Cultura Digital - Ensayo sobre los casos de hibridación de Apple Vision Pro y Descript desde la perspectiva de Lev Manovich
 
+**Autor:** Julián Ortega Pastor  
+**Asignatura:** Cultura Digital
+**Curso:** 2026-2027  
+**Fecha:** Diciembre de 2026
+
 # Planteamiento
 
 En su libro El software toma el mando, Lev Manovich explica que el software se ha convertido en la herramienta principal con la que creamos y consumimos cultura hoy en día. Según el, los medios digitales pasan por dos fases.
@@ -25,6 +30,7 @@ Todo esto es posible porque el software trabaja en segundo plano para unir mundo
 
 En definitiva, Apple Vision pro encaja muy bien con lo que Manovich describe como una nueva especie mediática. No se limita a juntar unas gafas de realidad virtual con un ordenador portátil, sino que fusiona la cámara de video en directo, la interfaz gráfica y el espacio tridimensional en un único medio híbrido. El entorno físico deja de ser el lugar donde ponemos una pantalla y se convierte en el propio soporte donde ocurre todo.
 
+![Gafas Apple Vision Pro](https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Apple_Vision_Pro_on_a_Table.jpg/960px-Apple_Vision_Pro_on_a_Table.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20250618123405)
 
 # Caso 2: Descript
 
@@ -40,6 +46,7 @@ Siguiendo las ideas de Manovich, esto demuestra que la hibridación no solo camb
 
 Por todo ello, Descript no es solo un editor de vídeo normal al que le han puesto un trascriptor automático. Es un medio híbrido en toda regla, donde el procesador de textos, la mesa de montaje y la voz funcionan como un solo lenguaje. El software borra la frontera entre escribir, hablar y editar, confirmando la teoría de Manovich sobre como los medios digitales se mezclan para crear herramientas totalmente nuevas.
 
+![programa descript](https://cdn.sanity.io/images/lsw4j9eq/production/126b70d12a747eb60c81bad5b72942f7d75041dd-1200x630.jpg?fit=max&auto=format)
 
 # Conclusiones
 
