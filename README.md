@@ -64,3 +64,9 @@ El software toma el mando. Editorial UOC
  - Adell Español, L, [Ferran]
  Fundamentos y evolución de la multimedia UOC
  [https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/es/index.html](https://recursos-aprenentatge.uoc.edu/cultura-digital/c6dc40e8-74b1-4e6e-b902-540ecc968a2b/es/index.html)
+ - Apple. (2023)
+ Comunicado de prensa: Presentamos Apple Vision Pro
+ [https://www.apple.com/us-es/newsroom/2023/06/introducing-apple-vision-pro/](https://www.apple.com/us-es/newsroom/2023/06/introducing-apple-vision-pro/)
+ - OpenAI. (2026)
+Cómo Descript gestiona el doblaje multilingüe de vídeos a escala
+[https://openai.com/es-ES/index/descript/](https://openai.com/es-ES/index/descript/)
